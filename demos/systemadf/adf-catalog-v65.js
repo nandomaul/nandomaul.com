@@ -1,8 +1,8 @@
 /* Portfolio preview only: supplied catalog covers. No remote database writes. */
 (()=>{
 'use strict';
-const covers={"3a98e7b8-3847-40b9-8d67-54f75d9e002e":"august-asset-official-store.png","463b1f88-c668-4d14-8b3e-20ebaa85ffc3":"828-realme-festival.png","6cacad59-ae04-463c-bb73-9226b09045ff":"september-official-store.png","8b3b65bd-79a9-4f3b-ba25-f58b7b963e96":"7-7-urgent-upload.png","a892140c-bbcb-41b4-831a-03e6624b9e4d":"october-assets.png","cb07a8a1-27f9-4282-8586-da506eac2141":"p4-series.png","e24c4652-53f3-4616-9a1e-b2439a864ddb":"realme-16-pro-5g-harry-potter-edition.png"};
-const removed=new Set(["c265417d-3789-4aca-bd85-957f914721f9","de2cc7b5-7aee-436f-92c1-dc2d85f12331","e20be536-143d-485f-b934-723ea4f22f16"]);
+const covers={"d0a41151-ed57-4453-a21f-938cec96e2fd":"august-asset-official-store.png","ac56f5d6-12a5-4a66-a7e1-b477ec9766fa":"828-realme-festival.png","74f5aebb-9f62-411c-a93e-a78c0cc24fd2":"september-official-store.png","92a26f2b-c8f4-4664-a58e-9eff14c21386":"7-7-urgent-upload.png","b333bb4a-29a4-42e2-a254-6a4657a77fb3":"october-assets.png","fc80017f-5ef4-4bdd-adcb-5d9d3c75dad5":"p4-series.png","9f059597-510f-4d45-aea8-e3c15e0f2703":"realme-16-pro-5g-harry-potter-edition.png"};
+const removed=new Set(["fa157726-e348-4e61-a897-d05154fc56f4","55cc4cc5-5169-45ab-afb3-df04ffe1522d","2450bbb5-3353-407d-accd-29f9fb9ea836"]);
 const prefix='nando_adf_v40_table_',marker='nando-adf-catalog-v65',checkpoint='nando-adf-before-catalog-v65';
 if(localStorage.getItem(marker))return;
 const before=new Map(),changes=new Map();

@@ -1,5 +1,6 @@
 User-Agent: *
 Allow: /
+Disallow: /porto-002/
 Disallow: /demos/
 Disallow: /ZeeMy/
 Disallow: /KhabilaKitchen/

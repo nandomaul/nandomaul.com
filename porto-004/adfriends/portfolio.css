@@ -1,0 +1,16 @@
+/* The four sprite atlases use independent tile sizes defined by the original UI. */
+.avatar.avatar-photo{background-image:url("./adf-demo-portraits-dLmOYBR4.webp")}
+.avatar.avatar-photo[data-atlas=expanded]{background-image:url("./adf-demo-portraits-expanded-8BRPGbf0.webp")}
+.avatar.avatar-photo[data-atlas=directory]{background-image:url("./adf-directory-portraits-D80q8mZl.webp")}
+.avatar.avatar-photo[data-atlas=team]{background-image:url("./adf-demo-team-cbcozHDB.webp")}
+@media(min-width:761px){
+ html body .access-page[data-launcher=true][data-experience-menu] .preview-menu-panel .preview-mode-grid--art.preview-mode-grid--experiences{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+}
+html body .access-page[data-experience-menu] .preview-menu-panel .preview-mode-grid--experiences>.preview-mode-card:last-child{grid-column:auto!important}
+html body .tour-actions:has([data-p3]) button:is([data-p3=prev],[data-p3=next]){width:39px;display:grid;place-items:center;line-height:1;padding:0;background:#ffffff14}
+html body .tour-actions:has([data-p3]) button:is([data-p3=prev],[data-p3=next]):disabled{opacity:.4}
+@media(max-width:620px){
+ html body .tour-actions:has([data-p3]){width:min(420px,calc(100% - 10px));justify-content:space-between;gap:1px}
+ html body .tour-actions:has([data-p3]) button{padding-inline:clamp(3px,1.4vw,9px);font-size:clamp(11px,3.1vw,13px)}
+ html body .tour-actions:has([data-p3]) button:is([data-p3=prev],[data-p3=next],.tour-exit){width:clamp(30px,9vw,40px)}
+}

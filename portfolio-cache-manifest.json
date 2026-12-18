@@ -1,10 +1,16 @@
 {
-  "version": "7e6892ddc4f36fbc",
+  "version": "3f4a566061dff4c9",
   "assets": [
     {
-      "path": "/_next/static/chunks/0_a962bbnk53e.js",
-      "bytes": 103619,
-      "hash": "e8286dc6988402223a763ede1e8125e2d63b070a5d10fd13a452b91a5b5829c6",
+      "path": "/_next/static/chunks/04mhogg9uoc8c.css",
+      "bytes": 5876,
+      "hash": "b12d3706d04ff5dfc64d47fbb2438f368e13207cb673219ef3261cb7c22a30d9",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/chunks/092r-mewpaf3q.js",
+      "bytes": 229052,
+      "hash": "30b1a7afdc2b4c18dbed0c12b4cbb9ca6e3b1b048440715e434664cb534d6f11",
       "priority": 0
     },
     {
@@ -14,9 +20,21 @@
       "priority": 0
     },
     {
-      "path": "/_next/static/chunks/0xa--a0onjdk5.js",
-      "bytes": 20898,
-      "hash": "a4a18eac6648aaef397cd68708d81e20ed286ed93803f1f6f189f4d3d2ba5887",
+      "path": "/_next/static/chunks/0kqziy-7_gy73.js",
+      "bytes": 22335,
+      "hash": "f5d8c9a70d70e2c60d6d7bc77cf29244cde157431406493def8961e125b59482",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/chunks/0t31me6l079w1.js",
+      "bytes": 65777,
+      "hash": "94f83d4837c4cfb6ec463fc5e8a7511f9e3adabf144bf6f652eca8bcbb8d38d7",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/chunks/15s00qzxzq2tv.js",
+      "bytes": 104014,
+      "hash": "d55ccebb853fab8304afc7e03c99029cc835abf6fdae2e4312c53b6a6691b39b",
       "priority": 0
     },
     {
@@ -26,15 +44,9 @@
       "priority": 0
     },
     {
-      "path": "/_next/static/chunks/1jfaf5gnr8y0g.css",
-      "bytes": 1173,
-      "hash": "327460cc43a80d88661f44842a19ba1d59726f4ae030a1805a2cdc3976d7ba86",
-      "priority": 0
-    },
-    {
-      "path": "/_next/static/chunks/1una7u5z6g9tu.js",
-      "bytes": 169043,
-      "hash": "ad22f41b8e1970e85923d7846ef2d08f081e0fe210071dfebfa719376f13bc71",
+      "path": "/_next/static/chunks/2w2twfe-ei61f.css",
+      "bytes": 34949,
+      "hash": "0f483e04b3b0af2d76626ff710c719112bdbbff41f7525f285122f79e25ec7fe",
       "priority": 0
     },
     {
@@ -44,9 +56,9 @@
       "priority": 0
     },
     {
-      "path": "/_next/static/chunks/39_j1bdzreq0m.js",
-      "bytes": 229288,
-      "hash": "a0cb7a4a53fbd01da1ea4c537d56e06ebcef9d3fdd6e79cb7b24809c70b41f82",
+      "path": "/_next/static/chunks/3d6pofxz58ynh.js",
+      "bytes": 171869,
+      "hash": "69ea88756eb9ebbc5f4139624f78357a85f12ae59c1f1fdc5cf29ae51d914dea",
       "priority": 0
     },
     {
@@ -56,15 +68,15 @@
       "priority": 0
     },
     {
-      "path": "/_next/static/chunks/3o0hrk7rbnbfq.js",
-      "bytes": 183452,
-      "hash": "3c1394657b77c62319e565b3ef2842f2f6830493ea5842084cac19a3a686cd71",
-      "priority": 0
-    },
-    {
       "path": "/_next/static/chunks/3qfy96eoyh-ek.js",
       "bytes": 13994,
       "hash": "0f13eecc75702fa059f047636cf8814acbb7acaf3702e75d5835ef85a49528b1",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/chunks/3v5m1v6-71-ar.js",
+      "bytes": 182251,
+      "hash": "60f7fec2780996043a1e464cc518d4477a1c57e607bbc7245e8a1a4bf84474f7",
       "priority": 0
     },
     {
@@ -77,6 +89,24 @@
       "path": "/_next/static/chunks/turbopack-2u1d16houkiyo.js",
       "bytes": 9974,
       "hash": "439be7f075d69bbf510ceca09cbc0856956be6f1268f40948a2566148e13de07",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/mbdlTLrEbB-ZcbGL5g7BW/_buildManifest.js",
+      "bytes": 219,
+      "hash": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/mbdlTLrEbB-ZcbGL5g7BW/_clientMiddlewareManifest.js",
+      "bytes": 96,
+      "hash": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
+      "priority": 0
+    },
+    {
+      "path": "/_next/static/mbdlTLrEbB-ZcbGL5g7BW/_ssgManifest.js",
+      "bytes": 107,
+      "hash": "acb6635cb8bf07a5a407c467dd429fe72539a0cf090b0668d27b36b4210fd3d7",
       "priority": 0
     },
     {
@@ -155,24 +185,6 @@
       "path": "/_next/static/media/f58031ded4338640-s.390ncx5urfkfu.woff2",
       "bytes": 7968,
       "hash": "f689f638f29fff460a2d5749edb5d5c38d7bef0389f32032d871f23fc6ebb008",
-      "priority": 0
-    },
-    {
-      "path": "/_next/static/qUO6OKi0EOk3LmXqYizpn/_buildManifest.js",
-      "bytes": 219,
-      "hash": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea",
-      "priority": 0
-    },
-    {
-      "path": "/_next/static/qUO6OKi0EOk3LmXqYizpn/_clientMiddlewareManifest.js",
-      "bytes": 96,
-      "hash": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a",
-      "priority": 0
-    },
-    {
-      "path": "/_next/static/qUO6OKi0EOk3LmXqYizpn/_ssgManifest.js",
-      "bytes": 107,
-      "hash": "acb6635cb8bf07a5a407c467dd429fe72539a0cf090b0668d27b36b4210fd3d7",
       "priority": 0
     },
     {
@@ -538,7 +550,7 @@
     {
       "path": "/demos/kreavityworks/assets/index-gHd_7__f.js",
       "bytes": 867162,
-      "hash": "596f0fa5c610ff2f16bc38d745c699baabdd379b7e272071f44685714a687075",
+      "hash": "6deb88b927fd7a693466a6873c1c8c6903da827d0bf62283eef3489806268237",
       "priority": 0
     },
     {
@@ -1323,8 +1335,8 @@
     },
     {
       "path": "/KhabilaKitchen/assets/index-j-FuDTqW.js",
-      "bytes": 352687,
-      "hash": "4cd7d89f070b1721e41af274ac1bbccc3b4c2ca169d281b1cf9d93167d9eda74",
+      "bytes": 353075,
+      "hash": "6b230e96f41eaf090166d9ee7873c184a8ddc15b6dc2cde0db7ba4961e358cf0",
       "priority": 0
     },
     {
